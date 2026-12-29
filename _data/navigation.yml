@@ -8,29 +8,27 @@
 #      Markdown formatted page while the second is generated using JSON.
 
 main:
-  - title: "Research"
-    url: /portfolio/
+  # - title: "Research"
+  #   url: /portfolio/
 
   - title: "Publications"
     url: /publications/
 
-  - title: "CEC Lab"
-    url: /lab/
+  # - title: "CEC Lab"
+  #   url: /lab/
     
   # - title: "Talks"
   #   url: /talks/    
 
-  - title: "Teaching"
-    url: /teaching/    
+  - title: "Participate in Research!"
+    url: /participate/
+
+  # - title: "Teaching"
+  #   url: /teaching/    
 
   - title: "News"
-    url: /year-archive/
-    
-  - title: "CV"
-    url: /cv/
+    url: /news/
     
   # - title: "CV"
-  #   url: /cv-json/
-    
-  - title: "Guide"
-    url: /markdown/
+  #   url: /files/MSmith_CV (Public Copy).pdf
+

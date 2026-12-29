@@ -1,7 +1,7 @@
 ---
 title: 'Congrats to Weiss OConnor!'
-date: 2015-08-14
-permalink: /posts/2012/08/blog-post-4/
+date: 2026-07-10
+permalink: /posts/2026/07/10/
 tags:
   - defenses
 ---
