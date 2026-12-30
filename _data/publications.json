@@ -1,0 +1,1838 @@
+[
+  {
+    "key": "HFESNSFPanel2026",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "From NSF Proposal to Award: Strategies and Lessons from Successful Human Factors Researchers",
+    "authors": [
+      {
+        "name": "Ranjana Mehta",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Denny Yu",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Divya Srinivasan",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "John Lee",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Invited Panel at the Human Factors and Ergonomics Society (HFES) Annual Meeting",
+    "year": 2026,
+    "month": 10,
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "publisher": "",
+    "doi": "",
+    "recent_eligible": false
+  },
+  {
+    "key": "Shand2026",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "Man Versus Machine: Utilizing Large Language Models to Increase Efficiency of Systematic Literature Reviews",
+    "authors": [
+      {
+        "name": "Emily Shand",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Jenna Johnson",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Lecture Presented at the 2026 Institute of Industrial and Systems Engineers (IISE) Annual Meeting",
+    "year": 2026,
+    "month": 5,
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "publisher": "",
+    "doi": "",
+    "recent_eligible": false
+  },
+  {
+    "key": "Garza2026",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "Centering the Patient Voice in Extended Reality to Support Empathy for Future Self: A Haptic Simulation of Joint Stiffness in Rheumatoid Arthritis",
+    "authors": [
+      {
+        "name": "Kimberly Garza",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Chad G. Rose",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Paxton Albright",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Shilpa Venkatachalam",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Cassie Clinton",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Jeffrey R. Curtis",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Poster Presented at the 2026 Virtual Medicine Conference",
+    "year": 2026,
+    "month": 3,
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "publisher": "",
+    "doi": "",
+    "recent_eligible": false
+  },
+  {
+    "key": "oconnor2026",
+    "type": "inproceedings",
+    "category": "Refereed Conference Proceedings",
+    "title": "Effects of Head-Worn AR Display Occlusion on Basic Flight Maneuver Performance",
+    "authors": [
+      {
+        "name": "Weiss OConnor",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": true,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Nicoletta Fala",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Mark Schall",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Proceedings of the Human Factors and Ergonomics Society (HFES) Annual Meeting",
+    "year": 2026,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "publisher": "",
+    "doi": "",
+    "recent_eligible": true
+  },
+  {
+    "key": "tankersley2026",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "Evaluating In-Vehicle Interface Potential for Driver Distraction through Hierarchical Task Analysis of Interaction Models",
+    "authors": [
+      {
+        "name": "Ben Tankersley",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "John Lenneman",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Work in Progress Paper and Poster Presented at the International ACM Conference on Automotive User Interfaces",
+    "year": 2026,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "publisher": "",
+    "doi": "",
+    "recent_eligible": false
+  },
+  {
+    "key": "omoniyi2026",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "Evaluating the effects of in‑vehicle infotainment input modalities on driver distraction",
+    "authors": [
+      {
+        "name": "Anthony Omoniyi",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": true,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Malek Jaber",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": true,
+        "mentee": false
+      },
+      {
+        "name": "Robert Haas III",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "John Lenneman",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Work in Progress Paper and Poster Presented at the International ACM Conference on Automotive User Interfaces",
+    "year": 2026,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "publisher": "",
+    "doi": "",
+    "recent_eligible": false
+  },
+  {
+    "key": "parent2025multimodal",
+    "type": "patent",
+    "category": "Patents and Patent Applications",
+    "title": "Multimodal output optimization in extended reality systems and methods of use thereof",
+    "authors": [
+      {
+        "name": "Mark Parent",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Benjamin Lafreniere",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Tanya Renee Jonker",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Wangxing Fu",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Jared Braun",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Michelle Li",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Dylan Wallace",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Brian Simpson",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Michael Croswell",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "others",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "",
+    "year": 2025,
+    "month": 10,
+    "volume": "",
+    "number": "US20250335021A1",
+    "pages": "",
+    "publisher": "Google Patents",
+    "doi": "",
+    "recent_eligible": false
+  },
+  {
+    "key": "nebeling2025techniques",
+    "type": "patent",
+    "category": "Patents and Patent Applications",
+    "title": "Techniques for interactive visualization for workspace awareness in collaborative authoring of metaverse environments, and systems and methods of use thereof",
+    "authors": [
+      {
+        "name": "Michael Nebeling",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Geonsun Lee",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Tovi Grossman",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Mark Parent",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Rorik Henrikson",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Brennan Jones",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Michael Glueck",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "",
+    "year": 2025,
+    "month": 10,
+    "volume": "",
+    "number": "US20250322628A1",
+    "pages": "",
+    "publisher": "Google Patents",
+    "doi": "",
+    "recent_eligible": false
+  },
+  {
+    "key": "Anthony2025",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "Evaluating Attentional Demands of In-Vehicle Interfaces",
+    "authors": [
+      {
+        "name": "Anthony Omoniyi",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": true,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "John Lenneman",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Lecture Presented at the 2025 Institute of Industrial and Systems Engineers (IISE) Annual Meeting",
+    "year": 2025,
+    "month": 5,
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "publisher": "",
+    "doi": "",
+    "recent_eligible": false
+  },
+  {
+    "key": "smith6",
+    "type": "inbook",
+    "category": "Book Chapters",
+    "title": "Designing Virtual Reality User Experiences for a Nonprofit Organization: Perspectives from Engineering Graduate Students and Community Partner",
+    "authors": [
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Felicia Chong",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Collaborations and Partnerships in User Experience",
+    "year": 2025,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "121–148",
+    "publisher": "WAC Clearinghouse",
+    "doi": "https://doi.org/10.37514/TPC-B.2025.2517.2.06",
+    "recent_eligible": true
+  },
+  {
+    "key": "smith7",
+    "type": "inbook",
+    "category": "Book Chapters",
+    "title": "Reflections on a Graduate-Level Engineering Service-Learning Project in a Virtual Reality and User Experience Course",
+    "authors": [
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Felicia Chong",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Collaborations and Partnerships in User Experience",
+    "year": 2025,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "149–154",
+    "publisher": "WAC Clearinghouse",
+    "doi": "https://doi.org/10.37514/TPC-B.2025.2517.2.07",
+    "recent_eligible": true
+  },
+  {
+    "key": "Denis2024",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "Performance Differences for Switching Sensory Modalities in Degraded Audio Environments",
+    "authors": [
+      {
+        "name": "Denis Kozhokar",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Brian Simpson",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Monica Sewell",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Krista Taylor",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      }
+    ],
+    "venue": "Poster Presented at the Human Factors and Ergonomics Society (HFES) Annual Meeting",
+    "year": 2024,
+    "month": 9,
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "publisher": "",
+    "doi": "",
+    "recent_eligible": false
+  },
+  {
+    "key": "Krista2024",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "Verbal Tasks for Multiple Modalities: A Literature Review",
+    "authors": [
+      {
+        "name": "Krista Taylor",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Denis Kozhokar",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Poster Presented at the Human Factors and Ergonomics Society (HFES) Annual Meeting",
+    "year": 2024,
+    "month": 9,
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "publisher": "",
+    "doi": "",
+    "recent_eligible": false
+  },
+  {
+    "key": "smith2024assessing",
+    "type": "inproceedings",
+    "category": "Refereed Conference Proceedings",
+    "title": "Assessing the Individual Experience of Comfort",
+    "authors": [
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Saman Madinei",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      }
+    ],
+    "venue": "Proceedings of the Human Factors and Ergonomics Society (HFES) Annual Meeting",
+    "year": 2024,
+    "month": 0,
+    "volume": "68",
+    "number": "1",
+    "pages": "704–708",
+    "publisher": "",
+    "doi": "https://doi.org/10.1177/10711813241260667",
+    "recent_eligible": true
+  },
+  {
+    "key": "cho2024minexr",
+    "type": "inproceedings",
+    "category": "Refereed Conference Proceedings",
+    "title": "MineXR: Mining Personalized Extended Reality Interfaces",
+    "authors": [
+      {
+        "name": "Hyunsung Cho",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Yukang Yan",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Kashyap Todi",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Mark Parent",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Tanya R Jonker",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Hrvoje Benko",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "David Lindlbauer",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems",
+    "year": 2024,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "1–17",
+    "publisher": "",
+    "doi": "https://doi.org/10.1145/3613904.3642394",
+    "recent_eligible": true
+  },
+  {
+    "key": "smith2024user",
+    "type": "inproceedings",
+    "category": "Refereed Conference Proceedings",
+    "title": "User Expectations for Comfort, Discomfort, and Wearability of Wrist-Worn Devices",
+    "authors": [
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Saman Madinei",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Jordan Livingston",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Anna Yu",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Proceedings of the Human Factors and Ergonomics Society (HFES) Annual Meeting",
+    "year": 2024,
+    "month": 0,
+    "volume": "68",
+    "number": "1",
+    "pages": "689–692",
+    "publisher": "",
+    "doi": "https://doi.org/10.1177/10711813241260673",
+    "recent_eligible": true
+  },
+  {
+    "key": "smith2023isolating",
+    "type": "article",
+    "category": "Refereed Journal Articles",
+    "title": "Isolating the Effect of Off-Road Glance Duration on Driving Performance: An Exemplar Study Comparing HDD and HUD in Different Driving Scenarios",
+    "authors": [
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Kiran Bagalkotkar",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Joseph L Gabbard",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "David R Large",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Gary Burnett",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Human Factors",
+    "year": 2023,
+    "month": 0,
+    "volume": "65",
+    "number": "5",
+    "pages": "833–845",
+    "publisher": "SAGE Publications Sage CA: Los Angeles, CA",
+    "doi": "https://doi.org/10.1177/00187208211031416",
+    "recent_eligible": true
+  },
+  {
+    "key": "skarbez2023time",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "It Is Time to Let Go of 'Virtual Reality'",
+    "authors": [
+      {
+        "name": "Richard Skarbez",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Mary C Whitton",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Communications of the ACM",
+    "year": 2023,
+    "month": 0,
+    "volume": "66",
+    "number": "10",
+    "pages": "41–43",
+    "publisher": "ACM New York, NY, USA",
+    "doi": "https://doi.org/10.1145/3590959",
+    "recent_eligible": false
+  },
+  {
+    "key": "orgbeh",
+    "type": "inbook",
+    "category": "Book Chapters",
+    "title": "Organisational Behaviour and the Business Environment",
+    "authors": [
+      {
+        "name": "Michelle Hammond",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Organisational Behavior: An Introduction",
+    "year": 2022,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "publisher": "Bloomsbury Publishing",
+    "doi": "",
+    "recent_eligible": true
+  },
+  {
+    "key": "skarbez2022presence",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "Presence and beyond: Evaluating user experience in AR/MR/VR",
+    "authors": [
+      {
+        "name": "Richard Skarbez",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Amela Sadagic",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Mary C Whitton",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Frontiers in Virtual Reality",
+    "year": 2022,
+    "month": 0,
+    "volume": "3",
+    "number": "",
+    "pages": "983694",
+    "publisher": "Frontiers Media SA",
+    "doi": "https://doi.org/10.3389/frvir.2022.983694",
+    "recent_eligible": false
+  },
+  {
+    "key": "smith2021determining",
+    "type": "article",
+    "category": "Refereed Journal Articles",
+    "title": "Determining the Impact of Augmented Reality Graphic Spatial Location and Motion on Driver Behaviors",
+    "authors": [
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Joseph L Gabbard",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Gary Burnett",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Chrisminder Hare",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Harpreet Singh",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Lee Skrypchuk",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Applied Ergonomics",
+    "year": 2021,
+    "month": 0,
+    "volume": "96",
+    "number": "",
+    "pages": "103510",
+    "publisher": "ElSevier",
+    "doi": "https://doi.org/10.1016/j.apergo.2021.103510",
+    "recent_eligible": true
+  },
+  {
+    "key": "skarbez2021mixed",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "Mixed Reality Doesn’t Need Standardized Evaluation Methods",
+    "authors": [
+      {
+        "name": "Richard Skarbez",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "M Whitton",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Presented at the CHI 2021 Workshop Evaluating User Experiences in Mixed Reality",
+    "year": 2021,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "publisher": "",
+    "doi": "https://doi.org/10.13140/RG.2.2.14305.02407",
+    "recent_eligible": false
+  },
+  {
+    "key": "skarbez2021revisiting",
+    "type": "article",
+    "category": "Refereed Journal Articles",
+    "title": "Revisiting Milgram and Kishino's Reality-Virtuality Continuum",
+    "authors": [
+      {
+        "name": "Richard Skarbez",
+        "is_me": false,
+        "equal_first_author": true,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": true,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Mary C Whitton",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Frontiers in Virtual Reality",
+    "year": 2021,
+    "month": 0,
+    "volume": "2",
+    "number": "",
+    "pages": "647997",
+    "publisher": "Frontiers Media SA",
+    "doi": "https://doi.org/10.3389/frvir.2021.647997",
+    "recent_eligible": true
+  },
+  {
+    "key": "gabbard2020perceptual",
+    "type": "article",
+    "category": "Refereed Journal Articles",
+    "title": "A Perceptual Color-Matching Method for Examining Color Blending in Augmented Reality Head-Up Display Graphics",
+    "authors": [
+      {
+        "name": "Joseph L Gabbard",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Coleman Merenda",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Gary Burnett",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "David R Large",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "IEEE Transactions on Visualization and Computer Graphics",
+    "year": 2020,
+    "month": 0,
+    "volume": "28",
+    "number": "8",
+    "pages": "2834–2851",
+    "publisher": "IEEE",
+    "doi": "https://doi.org/10.1109/TVCG.2020.3044715",
+    "recent_eligible": true
+  },
+  {
+    "key": "sasangohar2020",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "Application of mobile eye tracking to healthcare environments",
+    "authors": [
+      {
+        "name": "Farzan Sasangohar",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Denny Yu",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Allan Fong",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Ethan Larsen",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Poster Presented at the 2020 International Symposium on Human Factors and Ergonomics in Health Care",
+    "year": 2020,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "publisher": "",
+    "doi": "",
+    "recent_eligible": false
+  },
+  {
+    "key": "fox2020assessing",
+    "type": "inproceedings",
+    "category": "Refereed Conference Proceedings",
+    "title": "Assessing Psychosocial and Personal Factors in Industrial Work: Issues and Challenges for the Occupational Ergonomics Practitioner and Researcher",
+    "authors": [
+      {
+        "name": "Robert R Fox",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Stephen Bao",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Menekse Barim",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Sean Gallagher",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Carisa Harris-Adamson",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Ming-Lun Lu",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Jeannie Nigam",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Proceedings of the Human Factors and Ergonomics Society (HFES) Annual Meeting",
+    "year": 2020,
+    "month": 0,
+    "volume": "64",
+    "number": "1",
+    "pages": "896–899",
+    "publisher": "",
+    "doi": "https://doi.org/10.1177/1071181320641214",
+    "recent_eligible": true
+  },
+  {
+    "key": "smith2020hit",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "Hit the brakes! Augmented reality head-up display impact on driver responses to unexpected events",
+    "authors": [
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Lisa Jordan",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Kiran Bagalkotkar",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Srikar Sai Manjuluri",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Rishikesh Nittala",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Joseph Gabbard",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Poster Presented at the 12th International Conference on Automotive User Interfaces and Interactive Vehicular Applications",
+    "year": 2020,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "46–49",
+    "publisher": "",
+    "doi": "https://doi.org/10.1145/3409251.3411720",
+    "recent_eligible": false
+  },
+  {
+    "key": "de2020place",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "Place in the world or place on the screen? Investigating the effects of augmented reality head-up display user interfaces on drivers’ spatial knowledge acquisition and glance behavior",
+    "authors": [
+      {
+        "name": "Nayara de Oliveira Faria",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Joseph L Gabbard",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Poster Presented at the 2020 IEEE Conference on Virtual Reality and 3D User Interfaces",
+    "year": 2020,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "762–763",
+    "publisher": "",
+    "doi": "https://doi.org/10.1109/VRW50115.2020.00232",
+    "recent_eligible": false
+  },
+  {
+    "key": "gabbard2019ar",
+    "type": "article",
+    "category": "Refereed Journal Articles",
+    "title": "AR Drivesim: An Immersive Driving Simulator for Augmented Reality Head-Up Display Research",
+    "authors": [
+      {
+        "name": "Joseph L Gabbard",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Kyle Tanous",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Hyungil Kim",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Bryan Jonas",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Frontiers in Robotics and AI",
+    "year": 2019,
+    "month": 0,
+    "volume": "6",
+    "number": "",
+    "pages": "98",
+    "publisher": "Frontiers Media SA",
+    "doi": "https://doi.org/10.3389/frobt.2019.00098",
+    "recent_eligible": true
+  },
+  {
+    "key": "smith2017effects",
+    "type": "article",
+    "category": "Refereed Journal Articles",
+    "title": "The Effects of Augmented Reality Head-Up Displays on Drivers' Eye Scan Patterns, Performance, and Perceptions",
+    "authors": [
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Joseph L Gabbard",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Gary Burnett",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Nadejda Doutcheva",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      }
+    ],
+    "venue": "International Journal of Mobile Human Computer Interaction (IJMHCI)",
+    "year": 2017,
+    "month": 0,
+    "volume": "9",
+    "number": "2",
+    "pages": "1–17",
+    "publisher": "IGI Global Scientific Publishing",
+    "doi": "https://doi.org/10.4018/IJMHCI.2017040101",
+    "recent_eligible": true
+  },
+  {
+    "key": "smith2016augmented",
+    "type": "inproceedings",
+    "category": "Refereed Conference Proceedings",
+    "title": "Augmented Mirrors: Depth Judgments When Augmenting Video Displays to Replace Automotive Mirrors",
+    "authors": [
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Valerie Kane",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Joseph L Gabbard",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Gary Burnett",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "David R Large",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Proceedings of the Human Factors and Ergonomics Society (HFES) Annual Meeting",
+    "year": 2016,
+    "month": 0,
+    "volume": "60",
+    "number": "1",
+    "pages": "1590–1594",
+    "publisher": "",
+    "doi": "https://doi.org/10.1177/1541931213601367",
+    "recent_eligible": true
+  },
+  {
+    "key": "kane2016depth",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "Depth perception in mirrors: The effects of video-based augmented reality in driver's side view mirrors",
+    "authors": [
+      {
+        "name": "Valerie Kane",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Gary Burnett",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Joseph L Gabbard",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "David Large",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Poster Presented at the 2016 IEEE Conference on Virtual Reality and 3D User Interfaces",
+    "year": 2016,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "195–196",
+    "publisher": "",
+    "doi": "https://doi.org/10.1109/VR.2016.7504720",
+    "recent_eligible": false
+  },
+  {
+    "key": "merenda2016effects",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "Effects of real-world backgrounds on user interface color naming and matching in automotive AR HUDs",
+    "authors": [
+      {
+        "name": "Coleman Merenda",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Joseph Gabbard",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Gary Burnett",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "David Large",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Lecture Presented at IEEE VR 2016 Workshop on Perceptual and Cognitive Issues in AR (PERCAR)",
+    "year": 2016,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "1–6",
+    "publisher": "",
+    "doi": "https://doi.org/10.1109/PERCAR.2016.7562419",
+    "recent_eligible": false
+  },
+  {
+    "key": "smith2016head",
+    "type": "inproceedings",
+    "category": "Refereed Conference Proceedings",
+    "title": "Head-Up vs. Head-Down Displays: Examining Traditional Methods of Display Assessment While Driving",
+    "authors": [
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Joseph L Gabbard",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Christian Conley",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      }
+    ],
+    "venue": "Proceedings of the 8th International Conference on Automotive User Interfaces and Interactive Vehicular Applications",
+    "year": 2016,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "185–192",
+    "publisher": "",
+    "doi": "https://doi.org/10.1145/3003715.3005419",
+    "recent_eligible": true
+  },
+  {
+    "key": "smith2015opticalposter",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "Optical See-Through Head Up Displays' Effect on Depth Judgments of Real World Objects",
+    "authors": [
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Nadejda Doutcheva",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Joseph L Gabbard",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Gary Burnett",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "IEEE Conference on Virtual Reality and 3D User Interfaces",
+    "year": 2015,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "401–405",
+    "publisher": "",
+    "doi": "https://doi.org/10.1109/VR.2015.7223465",
+    "recent_eligible": false
+  },
+  {
+    "key": "smith2015optical",
+    "type": "inproceedings",
+    "category": "Refereed Conference Proceedings",
+    "title": "Optical See-Through HUDs Effect on Depth Judgments of Real World Objects",
+    "authors": [
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Nadejda Doutcheva",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Joseph L Gabbard",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Gary Burnett",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "IEEE Conference on Virtual Reality and 3D User Interfaces",
+    "year": 2015,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "285–286",
+    "publisher": "",
+    "doi": "https://doi.org/10.1109/VR.2015.7223407",
+    "recent_eligible": true
+  },
+  {
+    "key": "smith2015visual",
+    "type": "inproceedings",
+    "category": "Refereed Conference Proceedings",
+    "title": "Visual Search Tasks: the Effects of Head-Up Displays on Driving and Task Performance",
+    "authors": [
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Jillian Streeter",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": true
+      },
+      {
+        "name": "Gary Burnett",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Joseph L Gabbard",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Proceedings of the 7th International Conference on Automotive User Interfaces and Interactive Vehicular Applications",
+    "year": 2015,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "80–87",
+    "publisher": "",
+    "doi": "https://doi.org/10.1145/2799250.2799291",
+    "recent_eligible": true
+  },
+  {
+    "key": "reese2010pre",
+    "type": "misc",
+    "category": "Abstracts, Workshops, Posters, and Panels",
+    "title": "A Pre-Engineering Class to Help Transition Students into an Engineering Major",
+    "authors": [
+      {
+        "name": "Donna S Reese",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Robert Green",
+        "is_me": false,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      },
+      {
+        "name": "Missie Smith",
+        "is_me": true,
+        "equal_first_author": false,
+        "graduate_advisee": false,
+        "mentee": false
+      }
+    ],
+    "venue": "Lecture Presented at the 2010 American Society for Engineering Education Southeast Section Conference",
+    "year": 2010,
+    "month": 0,
+    "volume": "",
+    "number": "",
+    "pages": "",
+    "publisher": "",
+    "doi": "",
+    "recent_eligible": false
+  }
+]

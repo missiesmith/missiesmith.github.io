@@ -1,0 +1,44 @@
+<!-- SELECTED PUBLICATIONS -->
+
+{% if site.data.featured_publications.size > 0 %}
+
+  <section class="home-section">
+
+    <h2>Selected Publications</h2>
+
+    {% for key in site.data.featured_publications %}
+
+      {% assign pub = site.data.publications | where: "key", key | first %}
+
+      {% if pub %}
+        {% include publication-entry.html pub=pub %}
+      {% endif %}
+
+    {% endfor %}
+
+  </section>
+
+{% endif %}
+
+
+<!-- RECENT PUBLICATIONS -->
+
+<section class="home-section">
+
+  <h2>Recent Publications</h2>
+
+  {% assign recent = site.data.publications | where: "recent_eligible", true %}
+
+  {% for pub in recent limit:3 %}
+
+    {% include publication-entry.html pub=pub %}
+
+  {% endfor %}
+
+  <p>
+    <a href="{{ '/publications/' | relative_url }}">
+      All publications &rarr;
+    </a>
+  </p>
+
+</section>

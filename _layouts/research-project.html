@@ -1,0 +1,65 @@
+---
+layout: home
+---
+
+<section class="home-section">
+
+  <p>
+    <a href="{{ '/portfolio/' | relative_url }}">
+      &larr; All research
+    </a>
+  </p>
+
+  <h1>{{ page.title | escape }}</h1>
+
+  {% if page.subtitle %}
+    <p class="home-subtitle">
+      {{ page.subtitle | escape }}
+    </p>
+  {% endif %}
+
+  {% if page.image %}
+    <img
+      src="{{ page.image | relative_url }}"
+      alt="{{ page.image_alt | escape }}">
+  {% endif %}
+
+  <div class="research-metadata">
+
+    {% if page.funding %}
+      <p><strong>Funding:</strong> {{ page.funding | escape }}</p>
+    {% endif %}
+
+    {% if page.period %}
+      <p><strong>Project period:</strong> {{ page.period | escape }}</p>
+    {% endif %}
+
+    {% if page.status %}
+      <p><strong>Status:</strong> {{ page.status | escape }}</p>
+    {% endif %}
+
+  </div>
+
+  {{ content }}
+
+</section>
+
+{% if page.publications %}
+
+  <section class="home-section">
+
+    <h2>Related Publications</h2>
+
+    {% for key in page.publications %}
+
+      {% assign pub = site.data.publications | where: "key", key | first %}
+
+      {% if pub %}
+        {% include publication-entry.html pub=pub %}
+      {% endif %}
+
+    {% endfor %}
+
+  </section>
+
+{% endif %}

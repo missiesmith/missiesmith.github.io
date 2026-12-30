@@ -1,14 +1,79 @@
 ---
-layout: archive
-title: "Portfolio"
+layout: home
+title: "Research"
 permalink: /portfolio/
-author_profile: true
+author_profile: false
 ---
 
-{% include base_path %}
+<section class="home-section">
 
+  <h1>Research</h1>
 
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
+  <p>Research overview to be developed.</p>
 
+</section>
+
+<section class="home-section">
+
+  <h2>Research Themes</h2>
+
+  <div class="home-grid">
+
+    <div>
+      <h3>Human Information Processing</h3>
+      <p>Description to be developed.</p>
+    </div>
+
+    <div>
+      <h3>Human–Technology Interaction</h3>
+      <p>Description to be developed.</p>
+    </div>
+
+    <div>
+      <h3>Human–Systems Integration</h3>
+      <p>Description to be developed.</p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="home-section">
+
+  <h2>Current Research Projects</h2>
+
+  {% assign projects = site.research | where: "status", "Active" | sort: "order" %}
+
+  {% for project in projects %}
+
+    {% include research-summary.html project=project %}
+
+  {% endfor %}
+
+</section>
+
+<section class="home-section">
+
+  <h2>Application Domains</h2>
+
+  <div class="home-grid">
+
+    <div>
+      <h3>Automotive</h3>
+    </div>
+
+    <div>
+      <h3>Aviation</h3>
+    </div>
+
+    <div>
+      <h3>Immersive Technologies</h3>
+    </div>
+
+    <div>
+      <h3>Occupational Safety</h3>
+    </div>
+
+  </div>
+
+</section>

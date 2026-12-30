@@ -1,0 +1,36 @@
+<article class="research-summary">
+
+  {% if include.project.image %}
+
+    <img
+      src="{{ include.project.image | relative_url }}"
+      alt="{{ include.project.image_alt | escape }}"
+      class="research-summary-image">
+
+  {% endif %}
+
+  <div class="research-summary-content">
+
+    {% if include.project.subtitle %}
+      <p class="research-subtitle">
+        {{ include.project.subtitle | escape }}
+      </p>
+    {% endif %}
+
+    <h3>
+      <a href="{{ include.project.url | relative_url }}">
+        {{ include.project.title | escape }}
+      </a>
+    </h3>
+
+    <p>{{ include.project.summary | escape }}</p>
+
+    <p>
+      <a href="{{ include.project.url | relative_url }}">
+        Learn more &rarr;
+      </a>
+    </p>
+
+  </div>
+
+</article>
