@@ -1,3 +1,4 @@
+
 ---
 layout: research-project
 title: "Human-Centered Theoretical Framework for AR Interfaces"
@@ -12,16 +13,22 @@ order: 1
 
 ## Overview
 
-Project description to be developed.
+Augmented reality fundamentally changes how people access and integrate information from digital and physical environments. However, many existing approaches to interface design rely on assumptions about human information processing that may not hold across different technologies and contexts.
+
+This NSF CAREER project seeks to establish a human-centered theoretical foundation for understanding AR interfaces and informing their design.
 
 ## Research Objectives
 
-Research objectives to be developed.
+- Advance understanding of how people integrate digital and physical information.
+- Examine how contextual demands influence the effectiveness of AR interfaces.
+- Develop a theoretical framework connecting human capabilities, interface characteristics, and context.
 
-## Research Approach
+## Education and Broader Impacts
 
-Research approach to be developed.
+The project integrates research and education through student mentorship, technical communication, and efforts to make augmented reality more accessible to broader audiences.
 
-## Broader Impacts
+## Ongoing Activities
 
-Broader impacts to be developed.
+**[AR-MOSAIC — IEEE VR 2027 Workshop]({{ '/ar-mosaic/' | relative_url }})**
+
+An interactive workshop bringing together researchers and practitioners across AR/XR communities to explore systems, assumptions, interfaces, and context.

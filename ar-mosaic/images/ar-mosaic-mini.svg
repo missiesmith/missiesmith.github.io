@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1374" height="1014" viewBox="0 0 1374 1014" role="img" aria-labelledby="title desc" style="color-scheme:light">
+  <title id="title">AR-MOSAIC mini mark</title>
+  <desc id="desc">Four angular tiles form a letter M.</desc>
+  <polygon fill="#EFA282" points="0,0 440,0 673,338 546,500 0,420"/>
+  <polygon fill="#252A59" points="709,335 972,0 1374,0 1374,525 830,612 687,900 572,685 582,521"/>
+  <polygon fill="#9CD6CE" points="0,458 545,538 540,689 587,770 587,1014 0,1014"/>
+  <polygon fill="#087F96" points="858,650 1374,566 1374,1014 788,1014 788,780"/>
+</svg>

@@ -6,74 +6,52 @@ author_profile: false
 ---
 
 <section class="home-section">
-
   <h1>Research</h1>
 
-  <p>Research overview to be developed.</p>
+  <p>How do we design emerging technologies around the ways people perceive, interpret, and act on information?</p>
 
+  <p>My research examines the relationships between human capabilities, technological capabilities, and the contexts in which people interact with complex systems. I am particularly interested in how emerging technologies challenge existing assumptions about human performance and system design.</p>
+
+  <p>This work spans augmented and virtual reality, automotive systems, aviation, and occupational safety.</p>
 </section>
 
 <section class="home-section">
-
   <h2>Research Themes</h2>
 
   <div class="home-grid">
-
     <div>
       <h3>Human Information Processing</h3>
-      <p>Description to be developed.</p>
+      <p>Understanding how technology influences perception, attention, information integration, decision-making, and action.</p>
     </div>
 
     <div>
       <h3>Human–Technology Interaction</h3>
-      <p>Description to be developed.</p>
+      <p>Designing and evaluating interfaces that account for human capabilities, technological constraints, and contextual demands.</p>
     </div>
 
     <div>
       <h3>Human–Systems Integration</h3>
-      <p>Description to be developed.</p>
+      <p>Understanding how interactions between people, technologies, tasks, and environments influence overall system performance and safety.</p>
     </div>
-
   </div>
-
 </section>
 
 <section class="home-section">
+  <h2>Research Contributions</h2>
 
+  <ul>
+    <li>Advancing frameworks for describing and comparing how digital information is integrated into physical environments.</li>
+    <li>Identifying competing performance outcomes and tradeoffs associated with emerging interface technologies.</li>
+    <li>Connecting empirical findings about human performance to interface design and system requirements.</li>
+  </ul>
+</section>
+
+<section class="home-section">
   <h2>Current Research Projects</h2>
 
   {% assign projects = site.research | where: "status", "Active" | sort: "order" %}
 
   {% for project in projects %}
-
     {% include research-summary.html project=project %}
-
   {% endfor %}
-
-</section>
-
-<section class="home-section">
-
-  <h2>Application Domains</h2>
-
-  <div class="home-grid">
-
-    <div>
-      <h3>Automotive</h3>
-    </div>
-
-    <div>
-      <h3>Aviation</h3>
-    </div>
-
-    <div>
-      <h3>Immersive Technologies</h3>
-    </div>
-
-    <div>
-      <h3>Occupational Safety</h3>
-    </div>
-
-  </div>
-
 </section>

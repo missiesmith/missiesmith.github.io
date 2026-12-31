@@ -1,45 +1,60 @@
 ---
 layout: home
 permalink: /
-title: "About Dr. Missie Smith"
+title: "Missie Smith, PhD"
 author_profile: false
 redirect_from: 
   - /about/
   - /about.html
 ---
 
-I am an Assistant Professor in the Department of Industrial and Systems Engineering at Auburn University and Director of the Cognitive Engineering and Computing (CEC) Lab. My research focuses on human-systems integration and human–technology interaction, with the goal of designing safer, more effective, and more intuitive systems. My research integrates human factors, cognitive engineering, and emerging technologies to understand how people interact with complex systems. Current research areas include immersive technologies, augmented reality interfaces, driver interaction and distraction, human–AI interaction, and adaptive information presentation.
-
 <!-- INTRODUCTION -->
 
 <section class="home-section home-split">
 
   <div class="home-intro">
-    <h1>Missie Smith, PhD</h1>
+    <h1>About Dr. Smith</h1>
 
     <p class="home-subtitle">
-      Human Factors & Cognitive Engineering
+      Assistant Professor of Industrial & Systems
+      Engineering | Auburn University
     </p>
 
     <p>
-      Assistant Professor of Industrial and Systems
-      Engineering at Auburn University and Director
-      of the CEC Lab.
+      My research broadly focuses on understanding how people interact with emerging technologies and how we can use that understanding to engineer better systems. I also direct the Cognitive Engineering and Computing (CEC) Lab, which brings together students and researchers interested in human factors and emerging technologies. My approach to research has been shaped by my experiences in both academia and industry. Before joining Auburn in 2024, I spent four years as a Research Scientist at Meta Reality Labs and two years as an Assistant Professor at Oakland University.
     </p>
 
     <p>
-      My research focuses on human-systems integration
-      and human–technology interaction, with the goal
-      of designing safer, more effective, and more
-      intuitive systems.
+      Throughout my career, I have had opportunities to contribute to the field in ways that extend well beyond research. I care deeply about mentorship, education, and professional development. I have mentored more than 160 students and early-career researchers across academia and industry, and helping people navigate their own educational and professional paths is one of my favorite parts of my job. I also serve as Director of Auburn's Occupational Injury Prevention Program, where I help prepare the next generation of occupational safety and human factors professionals.
+    </p>
+
+    <p>
+      I am actively involved in the human factors and extended reality communities, currently serving as Secretary-Treasurer of the Human Factors and Ergonomics Society (HFES) and having held several leadership roles within HFES, IEEE VR, and IEEE ISMAR.
     </p>
 
     <p>
       <a href="{{ '/portfolio/' | relative_url }}">Research</a>
       &nbsp; | &nbsp;
       <a href="{{ '/publications/' | relative_url }}">Publications</a>
-    </p>
-  </div>
+      &nbsp; | &nbsp;
+      <a href="{{ '/files/MSmith_CV_Public.pdf' | relative_url }}">CV</a>
+
+      {% if site.author.email %}
+        {% assign email_parts = site.author.email | split: "@" %}
+        &nbsp; | &nbsp;
+        <a href="#contact"
+          id="contact"
+          data-user="{{ email_parts[0] | escape }}"
+          data-domain="{{ email_parts[1] | escape }}"
+          onclick="this.href='mailto:' + this.dataset.user + '@' + this.dataset.domain;">
+          Email
+        </a>
+        <noscript>
+          {{ email_parts[0] }} [at] {{ email_parts[1] }}
+        </noscript>
+      {% endif %}
+      </p>
+    </div>
 
   <div class="home-portrait">
     <img
@@ -93,20 +108,19 @@ I am an Assistant Professor in the Department of Industrial and Systems Engineer
 </section>
 
 
-<!-- FEATURED RESEARCH -->
+<!-- FEATURED RESEARCH
 
 <section class="home-section">
 
   <h2>Featured Research</h2>
 
-  <h3>NSF CAREER</h3>
+  {% assign featured_projects = site.research | where: "featured", true | sort: "order" %}
 
-  <p>
-    Developing a human-centered theoretical framework
-    for augmented reality interfaces.
-  </p>
+  {% for project in featured_projects %}
+    {% include research-summary.html project=project %}
+  {% endfor %}
 
-</section>
+</section> -->
 
 <!-- NEWS -->
 
@@ -146,7 +160,7 @@ I am an Assistant Professor in the Department of Industrial and Systems Engineer
         Opportunities for graduate and undergraduate
         researchers.
       </p>
-      <a href="{{ '/lab/' | relative_url }}">
+      <a href="{{ '/get-involved/#join-the-lab' | relative_url }}">
         Learn more &rarr;
       </a>
     </div>

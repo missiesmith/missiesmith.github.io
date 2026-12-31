@@ -1,7 +1,7 @@
 ---
 title: "Current Research Opportunities"
 permalink: /participate/
-author_profile: true
+author_profile: false
 ---
 <style>
 .page__content h2 {

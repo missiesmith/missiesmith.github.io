@@ -1,0 +1,57 @@
+graduate_students:
+ 
+  - name: "Emily Arnold"
+    degree: "MS Student"
+  #   image: "/images/people/student.jpg"
+  #   bio: "Brief research interests and background."
+  #   website: "https://example.com"
+
+  - name: "Tara Hamlehvar"
+    degree: "PhD Student"
+  #   image: "/images/people/student.jpg"
+  #   bio: "Brief research interests and background."
+  #   website: "https://example.com"
+
+  - name: "Malek Jaber"
+    degree: "PhD Student"
+    image: "/images/people/Malek-Jaber.jpg"
+    bio: "Malek Jaber holds an M.S. in Industrial and Systems Engineering from Auburn University and is currently pursuing a Ph.D. in Industrial and Systems Engineering, working in the Cognitive Engineering and Context Lab. His research interests include virtual reality, presence, in-vehicle interactions, human-technology interaction, and human factors."
+    website: "http://www.linkedin.com/in/malek-jaber"
+
+  - name: "Anthony Omoniyi"
+    degree: "PhD Student"
+  #   image: "/images/people/student.jpg"
+  #   bio: "Brief research interests and background."
+  #   website: "https://example.com"
+
+  - name: "Mathew Reed"
+    degree: "PhD Student"
+    image: "/images/people/Mathew-Reed.jpg"
+    bio: "Mathew Reed is a Human Factors Engineer supporting NASA's International Space Station, Artemis, and Moon Base programs. His research interests are focused on human-system integration, particularly context-aware alert coordination and adaptive information presentation in complex, multitasking environments. His work explores how competing alerts and system information can be prioritized, coordinated, and adaptively presented to support crew situational awareness, manage cognitive workload, and facilitate effective decision-making during spaceflight operations."
+  #   website: "https://example.com"
+
+  - name: "Ben Tankersley"
+    degree: "MS Student"
+    # image: "/images/people/Ben-Tankersley.jpg"
+    # bio: "placeholder"
+  #   website: "https://example.com"
+
+
+
+undergraduate_students:
+  - name: "Chenglin Chen"
+  #   research: "Optional research area"
+
+alumni:
+  - name: "Weiss O'Connor"
+    degree: "MS"
+    year: 2026
+    position: "US Air Force"
+  - name: "Julia Kelly"
+    degree: "BS"
+    year: 2026
+    postiion: ""
+  - name: "Hannah Nguyen"
+    degree: "BS"
+    year: 2026
+    position: "" 

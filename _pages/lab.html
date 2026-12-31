@@ -1,14 +1,80 @@
 ---
-layout: archive
-title: "CEC Lab"
+layout: home
+title: "People"
 permalink: /lab/
-author_profile: true
+author_profile: false
 ---
 
-{% include base_path %}
+<section class="home-section">
+  <h1>People</h1>
+  <p>Meet the students and researchers contributing to our work in human factors, cognitive engineering, and emerging technologies.</p>
+</section>
 
+{% if site.data.people.graduate_students %}
+<section class="home-section">
+  <h2>Graduate Students</h2>
 
-{% for post in site.portfolio %}
-  {% include archive-single.html %}
-{% endfor %}
+  <div class="people-grid">
+    {% for person in site.data.people.graduate_students %}
+    <article class="people-card">
 
+      {% if person.image %}
+      <img
+        src="{{ person.image | relative_url }}"
+        alt=""
+        class="people-photo"
+        loading="lazy">
+      {% endif %}
+
+      <div>
+        <h3>{{ person.name | escape }}</h3>
+        <p class="people-degree">{{ person.degree | escape }}</p>
+        <p>{{ person.bio | escape }}</p>
+
+        {% if person.website %}
+        <a href="{{ person.website }}">Personal website</a>
+        {% endif %}
+      </div>
+
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% if site.data.people.undergraduate_students %}
+<section class="home-section">
+  <h2>Undergraduate Researchers</h2>
+
+  <ul class="people-list">
+    {% for person in site.data.people.undergraduate_students %}
+    <li>
+      <strong>{{ person.name | escape }}</strong>
+      {% if person.research %}
+      — {{ person.research | escape }}
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+{% if site.data.people.alumni %}
+<section class="home-section">
+  <h2>Alumni</h2>
+
+<ul class="people-list">
+  {% for person in site.data.people.alumni %}
+    <li>
+      <strong>{{ person.name | escape }}</strong>
+      — {{ person.degree | escape }}, {{ person.year }}
+      {% if person.position and person.position != "" %}
+        <span class="alumni-position">
+          &mdash; {{ person.position | escape }}
+        </span>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>
+</section>
+{% endif %}
