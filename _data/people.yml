@@ -32,15 +32,16 @@ graduate_students:
 
   - name: "Ben Tankersley"
     degree: "MS Student"
-    # image: "/images/people/Ben-Tankersley.jpg"
-    # bio: "placeholder"
-  #   website: "https://example.com"
+    image: "/images/people/Ben-Tankersley.png"
+    bio: "Ben Tankersley is a master's student in Industrial and Systems Engineering at Auburn University who is fascinated by how people interact with technology. His research explores in-vehicle technologies, including infotainment systems and the use of touchscreens versus physical controls, and how these design choices affect driver attention and safety. He is also interested in human factors in healthcare, an area in which he gained experience through his internship at the Children's Hospital of Philadelphia."
+    website: "https://www.linkedin.com/in/ben-tankersley/"
 
 
 
 undergraduate_students:
   - name: "Chenglin Chen"
   #   research: "Optional research area"
+  - name: "Robert Haas"
 
 alumni:
   - name: "Weiss O'Connor"

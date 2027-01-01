@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AR in Context | Applied Ergonomics Conference 2027</title>
+  <meta name="description" content="A half-day interactive workshop on designing better augmented reality across industries, at the 30th Annual Applied Ergonomics Conference, March 22, 2027, Atlanta, GA.">
+  <link rel="canonical" href="https://missiesmith.github.io/ar-in-context/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AR in Context: Bridging Industries to Design Better Augmented Reality">
+  <meta property="og:description" content="An interactive workshop at the Applied Ergonomics Conference, March 22, 2027, Atlanta.">
+  <meta property="og:url" content="https://missiesmith.github.io/ar-in-context/">
+  <meta property="og:image" content="https://missiesmith.github.io/ar-in-context/images/AEC2027_Worshops_5_660x400.jpg">
+  <meta name="theme-color" content="#ffffff">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #fff; --ink: #253044; --navy: #192b50; --muted: #505967;
+      --accent: #a13e0a; --orange: #f47924; --soft: #fff5eb; --line: #e1dfdc;
+      --width: 1080px; --body-font: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --paper: #20232a; --ink: #edf0f5; --navy: #f0f3fc; --muted: #c2c9d6;
+        --accent: #ffbd8b; --orange: #ff9d60; --soft: #302c2a; --line: #4a4e58; }
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 var(--body-font); }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { color: var(--navy); }
+    a:focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+    .wrap { width: min(var(--width), calc(100% - 64px)); margin-inline: auto; }
+    .skip { position: absolute; top: -100px; left: 12px; background: #192b50; color: white; padding: 12px; z-index: 10; }
+    .skip:focus { top: 12px; color: white; }
+    header { border-bottom: 1px solid var(--line); }
+    .topbar { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { color: var(--navy); font-weight: 700; letter-spacing: -.02em; white-space: nowrap; font-size: 1.1rem; text-decoration: none; }
+    .brand::before { content: ""; display: inline-block; vertical-align: .06em; width: 10px; height: 10px; background: var(--orange); border-radius: 50%; margin-right: 10px; }
+    nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 23px; }
+    nav a { font-size: .92rem; color: var(--muted); text-decoration: none; }
+    nav a:hover { color: var(--navy); text-decoration: underline; }
+    .hero { padding: 52px 0 47px; display: grid; grid-template-columns: 1.18fr 1fr; gap: 40px; align-items: center; }
+    .eyebrow { color: var(--accent); font-size: .95rem; font-weight: 650; margin: 0 0 12px; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { color: var(--navy); font: 700 clamp(2.7rem,5.5vw,4rem)/1.05 var(--body-font); letter-spacing: -.045em; margin: 0 0 12px; }
+    .subtitle { display: block; font: 600 clamp(1.25rem,2.45vw,1.8rem)/1.25 var(--body-font); letter-spacing: -.02em; margin: 12px 0 20px; }
+    .details { display: flex; flex-wrap: wrap; gap: 5px 13px; color: var(--muted); font-size: .95rem; font-weight: 600; margin: 0 0 18px; padding: 0; list-style: none; }
+    .details li + li { border-left: 1px solid var(--line); padding-left: 13px; }
+    .hero-intro { font-size: 1.03rem; margin-bottom: 22px; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 19px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; background: #192b50; border: 1px solid #192b50; border-radius: 4px; color: white; font-weight: 650; font-size: .94rem; text-decoration: none; padding: 10px 17px; min-height: 44px; }
+    .button:hover { background: #31466d; border-color: #31466d; color: white; }
+    .poster { margin: 0; }
+    .poster a { display: block; }
+    .poster img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 5px; }
+    .poster figcaption { font-size: .82rem; color: var(--muted); margin-top: 8px; }
+    .section { border-top: 1px solid var(--line); padding: 43px 0; }
+    .section-head { margin-bottom: 24px; }
+    h2 { font: 650 clamp(1.55rem,3.15vw,2rem)/1.25 var(--body-font); color: var(--navy); letter-spacing: -.025em; margin: 0 0 12px; }
+    h3 { font-size: 1.08rem; line-height: 1.4; font-weight: 650; color: var(--navy); margin: 0 0 8px; }
+    .section-lead { font-size: 1.02rem; color: var(--muted); max-width: 850px; margin: 0; }
+    .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 35px; align-items: start; }
+    .about-grid p:last-child { margin-bottom: 0; }
+    .questions { border-left: 3px solid var(--orange); background: var(--soft); padding: 19px 22px; }
+    .questions p { margin-bottom: 12px; }
+    .questions p:last-child { margin-bottom: 0; }
+    .goals, .info-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 32px; }
+    .goal, .info-item { border-top: 1px solid var(--line); padding: 17px 0; }
+    .goal p, .info-item p { margin: 0; }
+    .audience { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .audience ul, .takeaways { padding-left: 21px; margin: 0; }
+    .audience li, .takeaways li { margin-bottom: 7px; }
+    .organizers { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 26px; }
+    .person { border-top: 1px solid var(--line); padding: 18px 0 0; }
+    .person img { width: 104px; height: 104px; object-fit: cover; border-radius: 4px; margin: 0 0 12px; }
+    .person h3 { margin: 0 0 2px; }
+    .affiliation { color: var(--accent); font-size: .9rem; font-weight: 600; margin-bottom: 10px; }
+    .person p:last-child { margin-bottom: 0; }
+    .contact-band { background: var(--soft); border-block: 1px solid var(--line); }
+    .contact-band .wrap { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-block: 27px; }
+    .contact-band h2 { font-size: 1.45rem; margin-bottom: 4px; }
+    .contact-band p { margin: 0; }
+    .footer { padding-block: 19px; display: flex; flex-wrap: wrap; gap: 10px 24px; justify-content: space-between; color: var(--muted); font-size: .86rem; }
+    .footer a { color: var(--muted); }
+    @media (max-width: 850px) {
+      .wrap { width: calc(100% - 40px); }
+      .hero { gap: 25px; padding: 43px 0; }
+      nav { gap: 6px 15px; }
+      .details li + li { border: 0; padding-left: 0; }
+      .organizers { gap: 16px; }
+    }
+    @media (max-width: 650px) {
+      .topbar { flex-wrap: wrap; gap: 8px; padding-block: 13px; }
+      nav { justify-content: flex-start; gap: 6px 17px; }
+      nav a { min-height: 28px; display: inline-flex; align-items: center; }
+      .hero { grid-template-columns: 1fr; gap: 26px; padding: 32px 0; }
+      h1 { font-size: clamp(2.5rem,11vw,3.7rem); }
+      .section { padding-block: 30px; }
+      .about-grid,.goals,.audience,.organizers,.info-grid { grid-template-columns: 1fr; gap: 17px; }
+      .goals,.info-grid { gap: 0; }
+      .person { display: grid; grid-template-columns: 88px minmax(0,1fr); gap: 15px; }
+      .person img { width: 88px; height: 88px; margin: 0; }
+      .contact-band .wrap { flex-direction: column; align-items: flex-start; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      :root { color-scheme: light; --paper: #fff; --ink: #202020; --navy: #192b50; --muted: #444; --accent: #843708; --line: #ddd; --soft: #fff; }
+      header,.actions,.button,.footer { display: none; }
+      .wrap { width: 100%; }
+      .hero,.section { padding: 15px 0; }
+      .person,.goal,.poster { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="#top">AR in Context</a>
+      <nav aria-label="Workshop navigation">
+        <a href="#about">About</a>
+        <a href="#activities">Activities</a>
+        <a href="#presenters">Presenters</a>
+        <a href="#registration">Registration</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" id="top" aria-labelledby="workshop-title">
+      <div>
+        <p class="eyebrow">30th Annual Applied Ergonomics Conference · Pre-conference workshop</p>
+        <h1 id="workshop-title">AR in Context<span class="subtitle">Bridging Industries to Design Better Augmented Reality</span></h1>
+        <ul class="details" aria-label="Workshop details">
+          <li><time datetime="2027-03-22">Monday, March 22, 2027</time></li>
+          <li>8 a.m.–noon ET</li>
+          <li>Hyatt Regency Atlanta, GA</li>
+        </ul>
+        <p class="hero-intro">An interactive half-day workshop for professionals interested in designing, evaluating, or deploying augmented reality in real workplaces. We'll compare experiences across industries and explore what makes AR effective in context.</p>
+        <div class="actions">
+          <a class="button" href="https://iise.org/aec/details.aspx?id=6928">Registration and fees</a>
+          <a href="https://www.iise.org/AEC/details.aspx?id=6962">Official workshop listing</a>
+        </div>
+      </div>
+      <figure class="poster">
+        <a href="https://iise.org/aec/details.aspx?id=6928">
+          <img src="images/AEC2027_Worshops_5_660x400.jpg" width="660" height="400" alt="Applied Ergonomics Conference 2027 promotional graphic for AR in Context, March 22, 8 a.m. to noon. Add a workshop through conference registration.">
+        </a>
+        <figcaption>Workshop graphic provided by IISE.</figcaption>
+      </figure>
+    </section>
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="section-head"><h2 id="about-heading">Why context matters</h2></div>
+      <div class="about-grid">
+        <div>
+          <p>Augmented reality (AR) is moving into real workplaces, where it is being used for training, assembly, maintenance, inspection, navigation, and other complex tasks. But what makes AR effective in one setting may make it distracting, difficult to use, or ineffective in another.</p>
+          <p>The answers may already exist, but in different places. Manufacturing, automotive, healthcare, aviation, defense, consumer technology, and other sectors face overlapping challenges involving attention, workload, visual clutter, information placement, technology limitations, and the realities of deploying AR in complex work environments. Yet lessons learned in one domain do not always reach another.</p>
+        </div>
+        <aside class="questions">
+          <h3>How do we determine what works, for whom, and under what conditions?</h3>
+          <p>How do the user, task, environment, and technology shape AR effectiveness?</p>
+          <p>Which lessons can transfer across industries, and which depend on the context?</p>
+        </aside>
+      </div>
+    </section>
+    <section class="section" id="activities" aria-labelledby="activities-heading">
+      <div class="section-head">
+        <h2 id="activities-heading">What we'll do</h2>
+        <p class="section-lead">This is an interactive working session built around sharing perspectives and comparing experiences from different industries.</p>
+      </div>
+      <div class="goals">
+        <article class="goal"><h3>Explore real-world scenarios</h3><p>Consider AR applications in complex workplaces and identify what makes them effective or difficult to use.</p></article>
+        <article class="goal"><h3>Map factors shaping AR effectiveness</h3><p>Examine how user capabilities, tasks, environments, and technology interact.</p></article>
+        <article class="goal"><h3>Compare challenges and approaches</h3><p>Share experiences with attention, workload, visual clutter, information placement, and practical deployment.</p></article>
+        <article class="goal"><h3>Identify transferable lessons</h3><p>Discuss what can be learned across industries and where solutions may need to change with context.</p></article>
+      </div>
+    </section>
+    <section class="section" id="participation" aria-labelledby="participation-heading">
+      <h2 id="participation-heading">Who should attend?</h2>
+      <div class="audience">
+        <div><p>We welcome professionals with expertise in ergonomics, human factors, safety, engineering, and research. Perspectives from different sectors are central to the workshop.</p><ul><li>Manufacturing and automotive</li><li>Healthcare and aviation</li><li>Defense and consumer technology</li><li>Other industries using or evaluating AR</li></ul></div>
+        <div class="questions"><h3>What you'll take away</h3>
+          <ul class="takeaways">
+            <li>A structured approach for evaluating AR in your organization.</li>
+            <li>A clearer understanding of common human factors pitfalls.</li>
+            <li>Insights into how other industries approach similar problems.</li>
+            <li>Connections with professionals working on AR across sectors.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="presenters" aria-labelledby="presenters-heading">
+      <div class="section-head"><h2 id="presenters-heading">Workshop presenters</h2></div>
+      <div class="organizers">
+        <article class="person">
+          <img src="images/Smith.jpeg" alt="Missie Smith" width="104" height="104" loading="lazy">
+          <div><h3>Missie Smith</h3><p class="affiliation">Auburn University</p><p>Assistant Professor of Industrial &amp; Systems Engineering. Her research examines human information processing and human-centered design of AR/MR systems, drawing on academic and industry XR research.</p></div>
+        </article>
+        <article class="person">
+          <img src="images/Warden.jpg" alt="Amelia Warden" width="104" height="104" loading="lazy">
+          <div><h3>Amelia Warden</h3><p class="affiliation">University of Michigan</p><p>Assistant Professor of Industrial and Operations Engineering studying how attention, visual perception, and decision-making inform the design of emerging technologies in safety-critical domains.</p></div>
+        </article>
+        <article class="person">
+          <img src="images/Zhao.jpg" alt="Brook Zhao" width="104" height="104" loading="lazy">
+          <div><h3>Brook Zhao</h3><p class="affiliation">Kennesaw State University</p><p>Assistant Professor of Software Engineering and Game Development working in XR, human–computer interaction, spatial cognition, and eye tracking.</p></div>
+        </article>
+      </div>
+    </section>
+    <section class="section" id="registration" aria-labelledby="registration-heading">
+      <div class="section-head"><h2 id="registration-heading">Registration and logistics</h2></div>
+      <div class="info-grid">
+        <div class="info-item"><h3>When and where</h3><p>Monday, March 22, 2027<br>8 a.m.–noon Eastern Time<br>Hyatt Regency Atlanta, Atlanta, Georgia</p></div>
+        <div class="info-item"><h3>How to register</h3><p>Register through the Applied Ergonomics Conference and select AR in Context as a pre-conference workshop. Workshops have a separate fee. See <a href="https://iise.org/aec/details.aspx?id=6928">registration and fees</a> and the <a href="https://www.iise.org/AEC/details.aspx?id=6962">official workshop listing</a>.</p></div>
+      </div>
+      <a class="button" href="https://iise.org/aec/details.aspx?id=6928">View conference registration</a>
+    </section>
+  </main>
+  <section class="contact-band" id="contact" aria-labelledby="contact-heading">
+    <div class="wrap">
+      <div><h2 id="contact-heading">Questions?</h2><p>Contact Missie Smith with questions about the workshop.</p><noscript><p>missie [at] auburn [dot] edu</p></noscript></div>
+      <a class="button email-link" href="#contact" data-user="missie" data-domain="auburn.edu" data-subject="AR in Context workshop inquiry">Email Missie Smith</a>
+    </div>
+  </section>
+  <footer class="wrap footer">
+    <span>AR in Context · Applied Ergonomics Conference 2027</span>
+    <a href="https://iise.org/AEC/">Conference website</a>
+  </footer>
+  <script>
+    // Construct the workshop contact email when clicked.
+    document.querySelectorAll('.email-link').forEach(link => {
+      link.addEventListener('click', () => {
+        link.href = 'mailto:' + link.dataset.user + '@' + link.dataset.domain + '?subject=' + encodeURIComponent(link.dataset.subject);
+      });
+    });
+  </script>
+</body>
+</html>

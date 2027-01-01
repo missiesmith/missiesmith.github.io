@@ -1,4 +1,3 @@
-
 ---
 layout: research-project
 title: "Human-Centered Theoretical Framework for AR Interfaces"
@@ -32,3 +31,7 @@ The project integrates research and education through student mentorship, techni
 **[AR-MOSAIC — IEEE VR 2027 Workshop]({{ '/ar-mosaic/' | relative_url }})**
 
 An interactive workshop bringing together researchers and practitioners across AR/XR communities to explore systems, assumptions, interfaces, and context.
+
+**[AR in Context — Applied Ergonomics Conference 2027 Workshop]({{ '/ar-in-context/' | relative_url }})**
+
+An interactive workshop bringing together professionals across industries to explore how users, tasks, environments, and technologies shape the effectiveness of augmented reality in real-world settings.

@@ -21,15 +21,19 @@ redirect_from:
     </p>
 
     <p>
-      My research broadly focuses on understanding how people interact with emerging technologies and how we can use that understanding to engineer better systems. I also direct the Cognitive Engineering and Computing (CEC) Lab, which brings together students and researchers interested in human factors and emerging technologies. My approach to research has been shaped by my experiences in both academia and industry. Before joining Auburn in 2024, I spent four years as a Research Scientist at Meta Reality Labs and two years as an Assistant Professor at Oakland University.
+      I spend a lot of time thinking about how people interact with technology. What makes some technologies intuitive and others frustrating? How does the context in which we use technology change what we need from it? And how can we use what we know about people to design better systems? These questions drive much of our work in the Cognitive Engineering and Context (CEC) Lab, which I direct at Auburn. One example is my NSF CAREER project, through which we are developing a human-centered theoretical framework for the design of augmented reality interfaces while creating educational opportunities that make emerging technologies and research more accessible.
     </p>
 
     <p>
-      Throughout my career, I have had opportunities to contribute to the field in ways that extend well beyond research. I care deeply about mentorship, education, and professional development. I have mentored more than 160 students and early-career researchers across academia and industry, and helping people navigate their own educational and professional paths is one of my favorite parts of my job. I also serve as Director of Auburn's Occupational Injury Prevention Program, where I help prepare the next generation of occupational safety and human factors professionals.
+      The way I approach these questions has been shaped by my experiences in both academia and industry. Before joining Auburn in 2024, I spent four years as a Research Scientist at Meta Reality Labs and two years as an Assistant Professor at Oakland University. Working in both settings has given me an appreciation for the connections between foundational research, real-world design challenges, and the people who work to bridge the two.
     </p>
 
     <p>
-      I am actively involved in the human factors and extended reality communities, currently serving as Secretary-Treasurer of the Human Factors and Ergonomics Society (HFES) and having held several leadership roles within HFES, IEEE VR, and IEEE ISMAR.
+      Just as much as I enjoy the research itself, I enjoy helping others find their own place in the field. I care deeply about mentorship, education, and professional development and have mentored more than 160 students and early-career researchers across academia and industry. Helping people navigate their own educational and professional paths is one of my favorite parts of my job. This interest also extends to my role as Director of Auburn's Occupational Injury Prevention Program.
+    </p>
+
+    <p>
+      My commitment to supporting others extends beyond my own lab and university. I am actively involved in the broader human factors and extended reality communities, currently serving as Secretary-Treasurer of the Human Factors and Ergonomics Society (HFES) and having held several leadership roles within HFES, IEEE VR, and IEEE ISMAR.
     </p>
 
     <p>
