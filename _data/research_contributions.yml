@@ -4,8 +4,8 @@
 - topic: AR interface design
   finding: More sophisticated interfaces do not necessarily support better performance.
   summary: In automotive AR research, simpler, fixed graphics encouraged more scanning for hazards, and participants preferred a screen-fixed graphic over world-relative alternatives. These findings challenge the assumption that more spatially integrated information is always better.
-  # image: "/images/research/visual-integration-framework.png"
-  # image_alt: "Comparison of overlay, localized, and integrated AR interfaces."
+  image: /images/research/ar-graphic-integration.jpg
+  image_alt: "Comparison of screen-fixed and world-relative AR graphics"
   references:
   - title: Determining the Impact of Augmented Reality Graphic Spatial Location and Motion on Driver Behaviors
     url: https://doi.org/10.1016/j.apergo.2021.103510
@@ -20,6 +20,12 @@
 - topic: XR terminology and classification
   finding: How we define technologies affects our ability to build on one another's research.
   summary: Revisiting Milgram and Kishino's reality–virtuality continuum with Richard Skarbez and Mary C. Whitton highlighted the need for clearer ways to characterize XR experiences and distinguish the dimensions that matter to research.
+  image: /images/research/reality-virtuality-continuum.jpg
+  image_alt: "Revised reality–virtuality continuum"
+  image_credit: "Reproduced from Skarbez, Smith, and Whitton (2021), Frontiers in Virtual Reality, Figure 2."
+  image_credit_url: "https://doi.org/10.3389/frvir.2021.647997"
+  image_license: "CC BY 4.0"
+  image_license_url: "https://creativecommons.org/licenses/by/4.0/"
   references:
   - title: Revisiting Milgram and Kishino's Reality-Virtuality Continuum
     url: https://doi.org/10.3389/frvir.2021.647997
@@ -37,6 +43,8 @@
 - topic: Theoretical framework development
   finding: Interface characteristics and contextual demands must be considered together.
   summary: The Visual Integration Framework (VIF) distinguishes how digital information is presented in relation to the physical environment, providing a foundation for investigating when particular design approaches may support or interfere with human performance. Our ongoing NSF CAREER research is evaluating and refining this framework across varied contexts.
+  image: /images/research/visual-integration-framework.jpg
+  image_alt: "Visual Integration Framework for AR interfaces"
   references:
   - title: NSF CAREER Research
     url: /research/nsf-career/

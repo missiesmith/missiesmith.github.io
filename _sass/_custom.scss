@@ -695,3 +695,144 @@ h3, h4, h5, h6 {
     max-height: 360px;
   }
 }
+
+//* Research project image layout */
+
+.research-summary.has-image {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+
+.research-summary img.research-summary-image {
+  flex: 0 0 auto;
+  width: auto;
+  height: auto;
+  max-width: 55%;
+  max-height: 220px;
+  object-fit: contain;
+  margin: 0;
+  border-radius: 6px;
+}
+
+.research-summary-content {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 650px) {
+  .research-summary.has-image {
+    flex-direction: column-reverse;
+    gap: 1rem;
+  }
+
+  .research-summary img.research-summary-image {
+    max-width: 100%;
+    max-height: 260px;
+    margin: 0 auto;
+  }
+}
+
+/* Research figure attribution */
+
+.contribution-image-credit {
+  margin-top: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 1.4;
+  color: var(--ms-muted);
+  text-align: left;
+}
+
+.contribution-image-credit a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.contribution-image-credit a:hover {
+  color: var(--ms-accent);
+}
+
+/* Large scientific contribution figures */
+
+.research-contribution .contribution-body.has-figure {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.research-contribution .contribution-body > p {
+  order: 1;
+}
+
+.research-contribution .contribution-figure {
+  order: 2;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.research-contribution .contribution-figure img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  max-height: 450px;
+  object-fit: contain;
+  margin: 0 auto;
+  border-radius: 6px;
+}
+
+/* Research contribution panels */
+
+article.research-contribution {
+  background: var(--ms-surface);
+  border: 1px solid var(--ms-border);
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin: 0 0 1.5rem;
+}
+
+article.research-contribution:last-child {
+  border-bottom: 1px solid var(--ms-border);
+  margin-bottom: 0;
+}
+
+.research-contribution .contribution-topic {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--ms-muted);
+  margin: 0 0 0.5rem;
+}
+
+.research-contribution h3 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+}
+
+/* Publication links within contribution panels */
+
+.research-contribution .contribution-references {
+  border-top: 1px solid var(--ms-border);
+  padding-top: 0.75rem;
+  margin-top: 1rem;
+}
+
+.research-contribution a.contribution-reference {
+  background: transparent;
+  border: none;
+  padding: 0.5rem 0;
+}
+
+.research-contribution .reference-title {
+  color: var(--ms-accent);
+}
+
+@media (max-width: 650px) {
+  article.research-contribution {
+    padding: 1rem;
+    margin-bottom: 1.25rem;
+  }
+}

@@ -45,6 +45,28 @@ author_profile: false
 </section>
 
 <section class="home-section">
+  <h2>Research Approach</h2>
+
+  <div class="home-grid">
+    <div>
+      <h3>Experimental Research</h3>
+      <p>Controlled experiments, simulation, and interactive prototypes to isolate the effects of technology and context on human behavior.</p>
+    </div>
+
+    <div>
+      <h3>Human Performance Measurement</h3>
+      <p>Behavioral measures, eye tracking, physiological assessment, and subjective measures to understand human performance from complementary perspectives.</p>
+    </div>
+
+    <div>
+      <h3>Frameworks and Modeling</h3>
+      <p>Task analysis and systematic conceptual frameworks to characterize complex interactions and experiences, from AR information integration to wearable comfort.</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="home-section">
   <h2>Selected Research Contributions</h2>
 
   {% for contribution in site.data.research_contributions %}
@@ -70,6 +92,31 @@ author_profile: false
               src="{{ contribution.image | relative_url }}"
               alt="{{ contribution.image_alt | escape }}"
               loading="lazy">
+
+            {% if contribution.image_credit %}
+              <figcaption class="contribution-image-credit">
+
+                {% if contribution.image_credit_url %}
+                  <a href="{{ contribution.image_credit_url }}">
+                    {{ contribution.image_credit | escape }}
+                  </a>
+                {% else %}
+                  {{ contribution.image_credit | escape }}
+                {% endif %}
+
+                {% if contribution.image_license %}
+                  {% if contribution.image_license_url %}
+                    · <a href="{{ contribution.image_license_url }}">
+                      {{ contribution.image_license | escape }}
+                    </a>
+                  {% else %}
+                    · {{ contribution.image_license | escape }}
+                  {% endif %}
+                {% endif %}
+
+              </figcaption>
+            {% endif %}
+
           </figure>
         {% endif %}
 
@@ -113,27 +160,6 @@ author_profile: false
 
   {% endfor %}
 
-</section>
-
-<section class="home-section">
-  <h2>Research Approach</h2>
-
-  <div class="home-grid">
-    <div>
-      <h3>Experimental Research</h3>
-      <p>Controlled experiments, simulation, and interactive prototypes to isolate the effects of technology and context on human behavior.</p>
-    </div>
-
-    <div>
-      <h3>Human Performance Measurement</h3>
-      <p>Behavioral measures, eye tracking, physiological assessment, and subjective measures to understand human performance from complementary perspectives.</p>
-    </div>
-
-    <div>
-      <h3>Frameworks and Modeling</h3>
-      <p>Task analysis and systematic conceptual frameworks to characterize complex interactions and experiences, from AR information integration to wearable comfort.</p>
-    </div>
-  </div>
 </section>
 
 <section class="home-section">

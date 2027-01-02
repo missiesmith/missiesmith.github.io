@@ -8,6 +8,8 @@ status: "Active"
 featured: true
 order: 2
 permalink: /research/vehicle-interfaces/
+image: /images/research/toyota-interfaces.jpg
+image_alt: "Examples of in-vehicle interfaces"
 ---
 
 ## Overview

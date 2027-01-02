@@ -7,6 +7,8 @@ status: "Active"
 featured: true
 order: 3
 permalink: /research/aviation-safety/
+image: /images/research/aviation-ar.jpg
+image_alt: "Augmented reality in an aviation environment"
 ---
 
 ## Overview
