@@ -59,7 +59,79 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
-        {{ content }}
+
+        {% if page.collection == 'posts' and page.news_photo %}
+
+          {% assign news_photo_url = page.news_photo | relative_url %}
+          {% assign news_photo_file = site.static_files | where: "path", page.news_photo | first %}
+
+          <div class="news-post-layout"
+              data-photo="{{ news_photo_url | escape }}">
+
+            <div class="news-post-copy">
+              {{ content }}
+
+              {% if news_photo_file %}
+                {% unless content contains news_photo_url %}
+                  <p>
+                    <img src="{{ news_photo_url }}"
+                        alt="{{ page.news_photo_alt | escape }}">
+                  </p>
+                {% endunless %}
+              {% endif %}
+            </div>
+
+          </div>
+
+          <script>
+            (function () {
+              const layout = document.querySelector(".news-post-layout");
+              if (!layout) return;
+
+              const expectedURL = new URL(layout.dataset.photo, document.baseURI).href;
+
+              const photo = Array.from(layout.querySelectorAll("img")).find(
+                img => img.src === expectedURL
+              );
+
+              if (!photo) return;
+
+              function arrangePhoto() {
+                if (!photo.naturalWidth || !photo.naturalHeight) return;
+
+                const paragraph = photo.parentElement;
+
+                if (paragraph.tagName !== "P" ||
+                    paragraph.children.length !== 1 ||
+                    paragraph.textContent.trim() !== "") return;
+
+                const ratio = photo.naturalWidth / photo.naturalHeight;
+
+                const figure = document.createElement("figure");
+                figure.className = "news-post-photo";
+
+                figure.appendChild(photo);
+                paragraph.remove();
+                layout.appendChild(figure);
+
+                if (ratio <= 1.15) {
+                  layout.classList.add("news-photo-side");
+                }
+              }
+
+              if (photo.complete) {
+                arrangePhoto();
+              } else {
+                photo.addEventListener("load", arrangePhoto, { once: true });
+              }
+            })();
+          </script>
+
+        {% else %}
+
+          {{ content }}
+
+        {% endif %}
 
         {% if page.citation and page.paperurl and page.slidesurl and page.bibtexurl %}
           <p style="font-size: smaller">Recommended citation: {{ page.citation }}<br /><a href="{{ page.paperurl }}">Download Paper</a> | <a href="{{ page.slidesurl }}">Download Slides</a> | <a href="{{ page.bibtexurl }}">Download Bibtex</a></p>

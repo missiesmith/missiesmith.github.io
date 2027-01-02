@@ -8,42 +8,30 @@ author_profile: false
 <section class="home-section">
   <h1>Research</h1>
 
-  <p>How do we design emerging technologies around the ways people perceive, interpret, and act on information?</p>
-
-  <p>My research examines the relationships between human capabilities, technological capabilities, and the contexts in which people interact with complex systems. I am particularly interested in how emerging technologies challenge existing assumptions about human performance and system design.</p>
-
-  <p>This work spans augmented and virtual reality, automotive systems, aviation, and occupational safety.</p>
+  <p>As technologies become increasingly intelligent, immersive, and autonomous, they change how people perceive information, allocate attention, make decisions, and interact with the world around them. Yet our understanding of human capabilities does not always keep pace with technological development.</p>
+  <p>Our research addresses this challenge by investigating how emerging technologies influence human behavior, translating that understanding into engineering requirements, and developing theoretical frameworks that guide the design and evaluation of human-centered systems.</p>
+  <p>Drawing on cognitive engineering, human factors, and human–computer interaction, we study these questions across automotive, aviation, extended reality, and other complex environments.</p>
 </section>
 
 <section class="home-section">
-  <h2>Research Themes</h2>
+  <h2>Research Directions</h2>
 
   <div class="home-grid">
     <div>
       <h3>Human Information Processing</h3>
-      <p>Understanding how technology influences perception, attention, information integration, decision-making, and action.</p>
+      <p>How do emerging technologies change the way people perceive, interpret, integrate, and act on information?</p>
     </div>
 
     <div>
-      <h3>Human–Technology Interaction</h3>
-      <p>Designing and evaluating interfaces that account for human capabilities, technological constraints, and contextual demands.</p>
+      <h3>Human-Centered Interface Engineering</h3>
+      <p>How can our understanding of human capabilities inform the design, evaluation, and engineering requirements of emerging interfaces?</p>
     </div>
 
     <div>
       <h3>Human–Systems Integration</h3>
-      <p>Understanding how interactions between people, technologies, tasks, and environments influence overall system performance and safety.</p>
+      <p>How should information, attention, decision-making, and control be distributed between people and increasingly intelligent technologies?</p>
     </div>
   </div>
-</section>
-
-<section class="home-section">
-  <h2>Research Contributions</h2>
-
-  <ul>
-    <li>Advancing frameworks for describing and comparing how digital information is integrated into physical environments.</li>
-    <li>Identifying competing performance outcomes and tradeoffs associated with emerging interface technologies.</li>
-    <li>Connecting empirical findings about human performance to interface design and system requirements.</li>
-  </ul>
 </section>
 
 <section class="home-section">
@@ -54,4 +42,123 @@ author_profile: false
   {% for project in projects %}
     {% include research-summary.html project=project %}
   {% endfor %}
+</section>
+
+<section class="home-section">
+  <h2>Selected Research Contributions</h2>
+
+  {% for contribution in site.data.research_contributions %}
+
+    <article class="research-contribution">
+
+      <p class="contribution-topic">
+        {{ contribution.topic | escape }}
+      </p>
+
+      <h3>{{ contribution.finding | escape }}</h3>
+
+      {% assign figure_file = nil %}
+      {% if contribution.image %}
+        {% assign figure_file = site.static_files | where: "path", contribution.image | first %}
+      {% endif %}
+
+      <div class="contribution-body{% if figure_file %} has-figure{% endif %}">
+
+        {% if figure_file %}
+          <figure class="contribution-figure">
+            <img
+              src="{{ contribution.image | relative_url }}"
+              alt="{{ contribution.image_alt | escape }}"
+              loading="lazy">
+          </figure>
+        {% endif %}
+
+        <p>{{ contribution.summary | escape }}</p>
+
+      </div>
+
+      <div class="contribution-references">
+
+        {% for reference in contribution.references %}
+
+          {% if reference.url contains '://' %}
+            {% assign reference_url = reference.url %}
+          {% else %}
+            {% assign reference_url = reference.url | relative_url %}
+          {% endif %}
+
+          <a class="contribution-reference" href="{{ reference_url }}">
+
+            <span class="reference-content">
+              <span class="reference-title">
+                {{ reference.title | escape }}
+              </span>
+
+              <span class="reference-detail">
+                {{ reference.detail | escape }}
+              </span>
+            </span>
+
+            <span class="reference-arrow" aria-hidden="true">
+              &rarr;
+            </span>
+
+          </a>
+
+        {% endfor %}
+
+      </div>
+
+    </article>
+
+  {% endfor %}
+
+</section>
+
+<section class="home-section">
+  <h2>Research Approach</h2>
+
+  <div class="home-grid">
+    <div>
+      <h3>Experimental Research</h3>
+      <p>Controlled experiments, simulation, and interactive prototypes to isolate the effects of technology and context on human behavior.</p>
+    </div>
+
+    <div>
+      <h3>Human Performance Measurement</h3>
+      <p>Behavioral measures, eye tracking, physiological assessment, and subjective measures to understand human performance from complementary perspectives.</p>
+    </div>
+
+    <div>
+      <h3>Frameworks and Modeling</h3>
+      <p>Task analysis and systematic conceptual frameworks to characterize complex interactions and experiences, from AR information integration to wearable comfort.</p>
+    </div>
+  </div>
+</section>
+
+<section class="home-section">
+  <h2>Research Workshops</h2>
+
+  <div class="home-grid">
+    <div>
+      <h3>AR-MOSAIC</h3>
+      <p><em>IEEE VR 2027 · February 27 · Melbourne, Australia</em></p>
+      <p>An interactive workshop bringing together researchers and practitioners across AR/XR communities to explore systems, assumptions, interfaces, and context.</p>
+      <p><a href="{{ '/ar-mosaic/' | relative_url }}">Workshop website</a></p>
+    </div>
+
+    <div>
+      <h3>AR in Context</h3>
+      <p><em>Applied Ergonomics Conference · March 22, 2027 · Atlanta, GA</em></p>
+      <p>An interactive workshop bringing together professionals across industries to explore how users, tasks, environments, and technologies shape the effectiveness of augmented reality in real-world settings.</p>
+      <p><a href="{{ '/ar-in-context/' | relative_url }}">Workshop website</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="home-section">
+  <h2>Publications</h2>
+
+  <p>Explore our research publications and related work.</p>
+  <p><a href="{{ '/publications/' | relative_url }}">Publication list</a> · <a href="https://scholar.google.com/citations?user=g8JAGuAAAAAJ">Google Scholar</a></p>
 </section>

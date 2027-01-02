@@ -1,83 +1,67 @@
 ---
-layout: archive
+layout: home
 permalink: /news/
 title: "News & Updates"
 author_profile: false
-classes: wide
 redirect_from:
   - /wordpress/blog-posts/
 ---
 
-<style>
-.news-entry {
-  display: flex;
-  align-items: flex-start;
-  gap: 24px;
-  margin-bottom: 24px;
-}
-#main .archive {
-  float: none;
-  width: 100%;
-  max-width: 1100px;
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 0;
-  padding-right: 0;
-}
+<section class="home-section news-page">
 
-.news-thumbnail {
-  flex: 0 0 150px;
-}
+  <h1>News &amp; Updates</h1>
 
-.news-thumbnail img {
-  width: 100%;
-  height: auto;
-  max-height: 150px;
-  object-fit: contain;
-  border-radius: 4px;
-}
+  {% assign written_year = "" %}
 
-.news-content {
-  flex: 1;
-  min-width: 0;
-}
+  {% for post in site.posts %}
 
-.news-content .archive__item-title {
-  margin-top: 0;
-}
+    {% assign year = post.date | date: "%Y" %}
 
-@media (max-width: 600px) {
-  .news-entry {
-    gap: 12px;
-  }
-
-  .news-thumbnail {
-    flex: 0 0 90px;
-  }
-}
-</style>
-
-{% include base_path %}
-{% capture written_year %}'None'{% endcapture %}
-{% for post in site.posts %}
-  {% capture year %}{{ post.date | date: '%Y' }}{% endcapture %}
-  {% if year != written_year %}
-    <h2 id="{{ year | slugify }}" class="archive__subtitle">{{ year }}</h2>
-    {% capture written_year %}{{ year }}{% endcapture %}
-  {% endif %}
-
-  <div class="news-entry">
-    {% if post.news_photo %}
-      <div class="news-thumbnail">
-        <a href="{{ post.url | relative_url }}">
-          <img src="{{ post.news_photo | relative_url }}"
-               alt="{{ post.title | escape }}">
-        </a>
-      </div>
+    {% if year != written_year %}
+      <h2 id="{{ year }}" class="news-year">{{ year }}</h2>
+      {% assign written_year = year %}
     {% endif %}
 
-    <div class="news-content">
-      {% include archive-single.html %}
-    </div>
-  </div>
-{% endfor %}
+    <article class="news-entry">
+
+      {% if post.news_photo %}
+        <a href="{{ post.url | relative_url }}"
+           class="news-thumbnail"
+           tabindex="-1"
+           aria-hidden="true">
+
+          <img
+            src="{{ post.news_photo | relative_url }}"
+            alt=""
+            loading="lazy"
+            style="object-position: {{ post.news_photo_position | default: '50% 50%' | escape }};">
+
+        </a>
+      {% endif %}
+
+      <div class="news-content">
+
+        <time class="news-date"
+              datetime="{{ post.date | date_to_xmlschema }}">
+          {{ post.date | date: "%B %Y" }}
+        </time>
+
+        <h3 class="news-title">
+          <a href="{{ post.url | relative_url }}">
+            {{ post.title | escape }}
+          </a>
+        </h3>
+
+        {% if post.excerpt %}
+          <p class="news-excerpt">
+            {{ post.excerpt | markdownify | strip_html | truncatewords: 32 | escape_once }}
+          </p>
+        {% endif %}
+
+      </div>
+
+    </article>
+
+  {% endfor %}
+
+</section>

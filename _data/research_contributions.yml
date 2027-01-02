@@ -1,0 +1,43 @@
+# Research contributions, in display order.
+# Optional: add image and image_alt to a contribution once the figure is in /images/research/.
+
+- topic: AR interface design
+  finding: More sophisticated interfaces do not necessarily support better performance.
+  summary: In automotive AR research, simpler, fixed graphics encouraged more scanning for hazards, and participants preferred a screen-fixed graphic over world-relative alternatives. These findings challenge the assumption that more spatially integrated information is always better.
+  # image: "/images/research/visual-integration-framework.png"
+  # image_alt: "Comparison of overlay, localized, and integrated AR interfaces."
+  references:
+  - title: Determining the Impact of Augmented Reality Graphic Spatial Location and Motion on Driver Behaviors
+    url: https://doi.org/10.1016/j.apergo.2021.103510
+    detail: Applied Ergonomics · 2021
+- topic: Human performance evaluation
+  finding: Established evaluation measures do not always capture the effects of emerging technologies.
+  summary: Research comparing head-up and head-down displays found that similar glance behavior could be associated with different driving behavior in realistic environments, but not in simpler ones. This illustrates why glance-based measures alone may not adequately characterize the safety implications of emerging displays.
+  references:
+  - title: 'Isolating the Effect of Off-Road Glance Duration on Driving Performance: An Exemplar Study Comparing HDD and HUD in Different Driving Scenarios'
+    url: https://doi.org/10.1177/00187208211031416
+    detail: Human Factors · 2023
+- topic: XR terminology and classification
+  finding: How we define technologies affects our ability to build on one another's research.
+  summary: Revisiting Milgram and Kishino's reality–virtuality continuum with Richard Skarbez and Mary C. Whitton highlighted the need for clearer ways to characterize XR experiences and distinguish the dimensions that matter to research.
+  references:
+  - title: Revisiting Milgram and Kishino's Reality-Virtuality Continuum
+    url: https://doi.org/10.3389/frvir.2021.647997
+    detail: Frontiers in Virtual Reality · 2021
+- topic: Comfort and wearability
+  finding: Complex human experiences require more comprehensive evaluation approaches.
+  summary: Research on comfort and wearability at Meta Reality Labs led to a systematic approach for investigating the many contributors to an individual's experience of comfort, even when technical specifications and prototypes are not yet available. Developing a framework for evaluation helps inform early engineering decisions when conventional product testing is not yet feasible.
+  references:
+  - title: Assessing the Individual Experience of Comfort
+    url: https://doi.org/10.1177/10711813241260667
+    detail: HFES Annual Meeting · 2024
+  - title: User Expectations for Comfort, Discomfort, and Wearability of Wrist-Worn Devices
+    url: https://doi.org/10.1177/10711813241260673
+    detail: HFES Annual Meeting · 2024
+- topic: Theoretical framework development
+  finding: Interface characteristics and contextual demands must be considered together.
+  summary: The Visual Integration Framework (VIF) distinguishes how digital information is presented in relation to the physical environment, providing a foundation for investigating when particular design approaches may support or interfere with human performance. Our ongoing NSF CAREER research is evaluating and refining this framework across varied contexts.
+  references:
+  - title: NSF CAREER Research
+    url: /research/nsf-career/
+    detail: Ongoing framework development · 2026–2031

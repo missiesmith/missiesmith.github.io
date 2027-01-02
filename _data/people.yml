@@ -17,6 +17,8 @@ graduate_students:
     image: "/images/people/Malek-Jaber.JPG"
     bio: "Malek Jaber holds an M.S. in Industrial and Systems Engineering from Auburn University and is currently pursuing a Ph.D. in Industrial and Systems Engineering, working in the Cognitive Engineering and Context Lab. His research interests include virtual reality, presence, in-vehicle interactions, human-technology interaction, and human factors."
     website: "http://www.linkedin.com/in/malek-jaber"
+    image_zoom: 1.6
+    image_position: "50% 0%"
 
   - name: "Anthony Omoniyi"
     degree: "PhD Student"
@@ -28,6 +30,7 @@ graduate_students:
     degree: "PhD Student"
     image: "/images/people/Mathew-Reed.jpg"
     bio: "Mathew Reed is a Human Factors Engineer supporting NASA's International Space Station, Artemis, and Moon Base programs. His research interests are focused on human-system integration, particularly context-aware alert coordination and adaptive information presentation in complex, multitasking environments. His work explores how competing alerts and system information can be prioritized, coordinated, and adaptively presented to support crew situational awareness, manage cognitive workload, and facilitate effective decision-making during spaceflight operations."
+    image_position: "0% 0%"
   #   website: "https://example.com"
 
   - name: "Ben Tankersley"
@@ -35,6 +38,8 @@ graduate_students:
     image: "/images/people/Ben-Tankersley.png"
     bio: "Ben Tankersley is a master's student in Industrial and Systems Engineering at Auburn University who is fascinated by how people interact with technology. His research explores in-vehicle technologies, including infotainment systems and the use of touchscreens versus physical controls, and how these design choices affect driver attention and safety. He is also interested in human factors in healthcare, an area in which he gained experience through his internship at the Children's Hospital of Philadelphia."
     website: "https://www.linkedin.com/in/ben-tankersley/"
+    image_position: "30% 60%"
+    image_zoom: 1.25
 
 
 

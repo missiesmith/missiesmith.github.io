@@ -15,18 +15,22 @@ Interested in participating in one of our research studies? View current recruit
 
 ---
 
-## Join the Lab
+<h2 id="join-the-lab">Join the Lab</h2>
 
-I welcome students interested in human factors, cognitive engineering, human–technology interaction, and the design of emerging technologies.
+<p>I welcome students interested in human factors, cognitive engineering, human–technology interaction, and the design of emerging technologies.</p>
 
-### Prospective Graduate Students
+<div class="involvement-subsection">
+  <h3>Prospective Graduate Students</h3>
+  <p>If you are interested in pursuing graduate research with me, I encourage you to get in touch with a brief introduction, your research interests, and why you are interested in working together.</p>
+</div>
 
-If you are interested in pursuing graduate research with me, I encourage you to get in touch with a brief introduction, your research interests, and why you are interested in working together.
+<div class="involvement-subsection">
+  <h3>Undergraduate Researchers</h3>
+  <p>Undergraduate students interested in gaining research experience are also encouraged to reach out. Research opportunities vary based on ongoing projects, student interests, and availability.</p>
+</div>
 
-### Undergraduate Researchers
-
-Undergraduate students interested in gaining research experience are also encouraged to reach out. Research opportunities vary based on ongoing projects, student interests, and availability.
-
-[Learn more about my research]({{ '/portfolio/' | relative_url }}) · [Meet the people]({{ '/lab/' | relative_url }})
-
-[Contact information]({{ '/' | relative_url }})
+<div class="involvement-links">
+  <a href="{{ '/portfolio/' | relative_url }}">Explore research</a>
+  <a href="{{ '/lab/' | relative_url }}">Meet the people</a>
+  <a href="{{ '/#contact' | relative_url }}">Contact information</a>
+</div>

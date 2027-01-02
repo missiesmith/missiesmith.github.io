@@ -3,6 +3,7 @@ title: What can psychology teach us about engineering AR?
 date: 2024-10-30
 news_photo: /images/news/2024-10-30-csulb-talk.jpeg
 news_photo_alt: Dr. Smith visiting California State University, Long Beach
+news_photo_position: "100% 10%"
 ---
 
 Designing an augmented reality display for a driver is as much a question about human attention and perception as it is about technology. So it was a natural fit for Dr. Smith to visit the psychology department at California State University, Long Beach, and discuss how the two disciplines intersect.

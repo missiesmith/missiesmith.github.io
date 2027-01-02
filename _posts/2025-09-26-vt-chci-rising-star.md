@@ -3,6 +3,7 @@ title: Returning to Virginia Tech for CHCI’s 30th anniversary
 date: 2025-09-26
 news_photo: /images/news/2025-09-26-vt-chci-rising-star.jpeg
 news_photo_alt: Dr. Smith receiving the Virginia Tech CHCI Rising Star Award
+news_photo_position: "0% 20%"
 news_photos:
 - path: /images/news/2025-09-26-vt-chci-rising-star-2.jpeg
   alt: Reconnecting with the Virginia Tech CHCI community

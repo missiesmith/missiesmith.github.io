@@ -3,6 +3,7 @@ title: Ben Tankersley and Dr. Smith receive the Spencer Mentorship Award
 date: 2026-04-10
 news_photo: /images/news/2026-04-10-spencer-mentorship.jpeg
 news_photo_alt: Ben Tankersley and Dr. Smith receiving the Mark A. Spencer Creative Mentorship Award
+news_photo_position: "50% 0%"
 ---
 
 When Ben Tankersley joined our lab in Fall 2024, he started with a broad question: how can we systematically describe what drivers need to do to interact with vehicle interfaces?

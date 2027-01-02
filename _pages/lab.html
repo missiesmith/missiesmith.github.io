@@ -7,7 +7,7 @@ author_profile: false
 
 <section class="home-section">
   <h1>People</h1>
-  <p>Meet the students and researchers contributing to our work in human factors, cognitive engineering, and emerging technologies.</p>
+  <p>The CEC Lab brings together students and researchers with diverse backgrounds, interests, and perspectives, united by a shared curiosity about how people interact with technology. Together, we explore new research questions, learn from one another, and work toward designing better human–technology systems. Meet the people who make up our lab community.</p>
 </section>
 
 {% if site.data.people.graduate_students %}
@@ -18,23 +18,35 @@ author_profile: false
     {% for person in site.data.people.graduate_students %}
     <article class="people-card">
 
-      {% if person.image %}
-      <img
-        src="{{ person.image | relative_url }}"
-        alt=""
-        class="people-photo"
-        loading="lazy">
-      {% endif %}
+      <div class="people-card-header">
 
-      <div>
-        <h3>{{ person.name | escape }}</h3>
-        <p class="people-degree">{{ person.degree | escape }}</p>
-        <p>{{ person.bio | escape }}</p>
-
-        {% if person.website %}
-        <a href="{{ person.website }}">Personal website</a>
+        {% if person.image %}
+        <div class="people-photo-frame">
+          <img
+            src="{{ person.image | relative_url }}"
+            alt="{{ person.name | escape }}"
+            class="people-photo"
+            style="
+              object-position: {{ person.image_position | default: '50% 50%' | escape }};
+              transform: scale({{ person.image_zoom | default: 1 }});
+              transform-origin: {{ person.image_position | default: '50% 50%' | escape }};
+            "
+            loading="lazy">
+        </div>
         {% endif %}
+
+        <div class="people-info">
+          <h3>{{ person.name | escape }}</h3>
+          <p class="people-degree">{{ person.degree | escape }}</p>
+        </div>
+
       </div>
+
+      <p class="people-bio">{{ person.bio | escape }}</p>
+
+      {% if person.website %}
+        <a href="{{ person.website }}">Personal website</a>
+      {% endif %}
 
     </article>
     {% endfor %}
